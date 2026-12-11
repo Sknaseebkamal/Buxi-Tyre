@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Checkout | Buxi-TyreMart</title><link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header class="site-header"><nav class="nav container">
+        <a class="brand" href="index.html">Buxi-<span>TyreMart</span></a>
+        <div class="nav-links"><a href="cart.html">Cart</a><a href="profile.html">Profile</a></div>
+    </nav></header>
+    <main class="section container">
+        <p class="eyebrow">Checkout</p><h1>Place your order</h1>
+        <form id="checkout-form" class="form-card">
+            <label>Delivery address<select id="address" name="address" required></select></label>
+            <fieldset>
+                <legend>Payment method</legend>
+                <label><input type="radio" name="paymentMethod" value="UPI" checked> UPI</label>
+                <label><input type="radio" name="paymentMethod" value="COD"> Cash on delivery</label>
+            </fieldset>
+            <p id="upi-details" class="notice"></p>
+            <label>UPI UTR<input name="utr" placeholder="Enter UTR/reference"></label>
+            <label>Payment proof<input name="proof" type="file" accept="image/jpeg,image/png,image/webp"></label>
+            <label>Order notes<textarea name="notes" rows="3"></textarea></label>
+            <h2>Total: <span id="checkout-total">₹0</span></h2>
+            <button class="button">Place order</button>
+        </form>
+    </main>
+    <footer class="site-footer"><div class="container"><p>© 2026 Buxi-TyreMart</p></div></footer>
+    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+    <script src="js/supabase-config.js"></script><script src="js/api.js"></script>
+    <script src="js/auth.js"></script><script src="js/checkout.js"></script>
+</body>
+</html>

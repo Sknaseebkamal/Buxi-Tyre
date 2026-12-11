@@ -1,0 +1,4 @@
+.product-toolbar { background: white; padding: 18px; border: 1px solid var(--border); border-radius: 12px; }
+.product-toolbar form { display: flex; gap: 12px; }
+.product-toolbar input { flex: 1; }
+.product-toolbar .button { white-space: nowrap; }

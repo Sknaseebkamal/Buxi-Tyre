@@ -1,0 +1,19 @@
+.env
+.env.*
+!.env.example
+
+backend/target/
+backend/.idea/
+backend/*.iml
+
+.idea/
+.vscode/
+*.iml
+*.log
+
+node_modules/
+.DS_Store
+Thumbs.db
+
+# Startup logs
+backend/startup-error.txt

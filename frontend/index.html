@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Buxi-TyreMart | Tyres for every road</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/products.css">
+</head>
+<body>
+    <header class="site-header">
+        <nav class="nav container">
+            <a class="brand" href="index.html">Buxi-<span>TyreMart</span></a>
+            <div class="nav-links">
+                <a href="index.html">Home</a>
+                <a href="about.html">About</a>
+                <a href="products.html">Products</a>
+                <a href="contact.html">Contact</a>
+                <a href="login.html" data-auth="out">Login</a>
+                <a href="register.html" data-auth="out">Register</a>
+                <a href="cart.html" data-auth="in">Cart</a>
+                <a href="my-orders.html" data-auth="in">My Orders</a>
+                <a href="profile.html" data-auth="in">Profile</a>
+                <button class="button" data-auth="in" onclick="BuxiAuth.signOut()">Logout</button>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero">
+            <div class="container hero-grid">
+                <div>
+                    <p class="eyebrow">Trusted tyre marketplace</p>
+                    <h1>Tyres built for every road.</h1>
+                    <p>Browse quality tyres, compare sizes and vehicles, and place secure UPI or COD orders.</p>
+                    <a class="button" href="products.html">Shop tyres</a>
+                </div>
+                <div class="hero-panel">
+                    <h2>Fast, simple ordering</h2>
+                    <p>Search products, add them to your cart, choose delivery, and track every order.</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="section container">
+            <div class="section-heading">
+                <div>
+                    <p class="eyebrow">Featured products</p>
+                    <h2>Available tyres</h2>
+                </div>
+                <a href="products.html">View all</a>
+            </div>
+            <div id="product-list" class="product-grid"></div>
+        </section>
+
+        <section class="section container feature-grid">
+            <article class="card"><h3>Verified products</h3><p>Products are managed by the Buxi-TyreMart admin team.</p></article>
+            <article class="card"><h3>UPI & COD</h3><p>Choose UPI proof payment or cash on delivery at checkout.</p></article>
+            <article class="card"><h3>Order tracking</h3><p>View order status from placement to delivery.</p></article>
+        </section>
+    </main>
+
+    <footer class="site-footer"><div class="container"><p>© 2026 Buxi-TyreMart</p></div></footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+    <script src="js/supabase-config.js"></script>
+    <script src="js/api.js"></script>
+    <script src="js/auth.js"></script>
+    <script src="js/products.js"></script>
+</body>
+</html>

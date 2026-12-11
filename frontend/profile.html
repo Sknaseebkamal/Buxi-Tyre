@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>My profile | Buxi-TyreMart</title><link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header class="site-header"><nav class="nav container">
+        <a class="brand" href="index.html">Buxi-<span>TyreMart</span></a>
+        <div class="nav-links"><a href="products.html">Products</a><a href="cart.html">Cart</a><a href="my-orders.html">My Orders</a></div>
+    </nav></header>
+    <main class="section container">
+        <p class="eyebrow">Account</p><h1>My profile</h1>
+        <form id="profile-form" class="form-card">
+            <label>Full name<input name="fullName" required></label>
+            <label>Phone<input name="phone"></label>
+            <button class="button">Save profile</button>
+        </form>
+        <h2>Delivery addresses</h2>
+        <ul id="address-list"></ul>
+        <form id="address-form" class="form-card">
+            <div class="form-grid">
+                <label>Label<input name="label" value="Home"></label>
+                <label>Recipient name<input name="recipientName" required></label>
+                <label>Phone<input name="phone" required></label>
+                <label>Address line 1<input name="line1" required></label>
+                <label>Address line 2<input name="line2"></label>
+                <label>City<input name="city" required></label>
+                <label>State<input name="state" required></label>
+                <label>Postal code<input name="postalCode" required></label>
+                <label>Country<input name="country" value="India"></label>
+            </div>
+            <label><input type="checkbox" name="isDefault"> Set as default</label>
+            <button class="button">Add address</button>
+        </form>
+    </main>
+    <footer class="site-footer"><div class="container"><p>© 2026 Buxi-TyreMart</p></div></footer>
+    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+    <script src="js/supabase-config.js"></script><script src="js/api.js"></script>
+    <script src="js/auth.js"></script><script src="js/profile.js"></script>
+</body>
+</html>

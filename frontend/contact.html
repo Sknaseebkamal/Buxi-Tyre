@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Contact | Buxi-TyreMart</title><link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header class="site-header"><nav class="nav container">
+        <a class="brand" href="index.html">Buxi-<span>TyreMart</span></a>
+        <div class="nav-links"><a href="index.html">Home</a><a href="products.html">Products</a></div>
+    </nav></header>
+    <main class="section container">
+        <p class="eyebrow">Contact us</p><h1>How can we help?</h1>
+        <div class="form-card">
+            <form id="contact-form">
+                <label>Name<input name="name" required></label>
+                <label>Email<input name="email" type="email" required></label>
+                <label>Message<textarea name="message" rows="5" required></textarea></label>
+                <button class="button">Send message</button>
+            </form>
+        </div>
+    </main>
+    <footer class="site-footer"><div class="container"><p>© 2026 Buxi-TyreMart</p></div></footer>
+    <script>
+        document.querySelector("#contact-form").addEventListener("submit", event => {
+            event.preventDefault();
+            alert("Thank you. We will respond soon.");
+            event.currentTarget.reset();
+        });
+    </script>
+</body>
+</html>

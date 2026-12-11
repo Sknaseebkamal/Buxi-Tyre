@@ -1,0 +1,12 @@
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Payment settings | Buxi-TyreMart</title><link rel="stylesheet" href="../css/style.css"><link rel="stylesheet" href="../css/admin.css"></head>
+<body data-admin-page="payment-settings">
+<header class="site-header"><nav class="nav container"><a class="brand" href="../index.html">Buxi-<span>TyreMart</span></a></nav></header>
+<div class="admin-layout"><aside class="admin-sidebar"><strong>Admin</strong><a href="dashboard.html">Dashboard</a><a href="products.html">Products</a><a href="categories.html">Categories</a><a href="orders.html">Orders</a><a href="customers.html">Customers</a><a href="payments.html">Payments</a><a href="payment-settings.html">Payment settings</a><a href="inventory.html">Inventory</a></aside>
+<main class="admin-content"><h1>UPI payment settings</h1><form id="payment-settings-form" class="form-card">
+<label>UPI ID<input name="upiId" required></label><label>Payee name<input name="payeeName" required></label><label>Instructions<textarea name="instructions"></textarea></label>
+<label><input type="checkbox" name="active"> Enabled</label><button class="button">Save settings</button></form></main></div>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script><script src="../js/supabase-config.js"></script><script src="../js/api.js"></script><script src="../js/auth.js"></script><script src="../js/admin.js"></script>
+</body></html>
